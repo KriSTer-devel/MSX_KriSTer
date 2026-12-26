@@ -1,0 +1,15 @@
+# KV260 Drop-In MiSTer Core Manifest: Msx
+id=msx
+name=Msx (MiSTer KV260)
+category=Computer
+description=Upstream MiSTer-devel Msx core ported to AMD Kria KV260 (URAM288 0-BRAM kit)
+bitstream=/lib/firmware/mister-msx/mister_msx_kv260.bit.bin
+dtbo=/lib/firmware/mister-msx/mister_msx_kv260.dtbo
+overlay=mister-msx
+launcher=/usr/local/bin/kv260-hps-daemon
+args=--base 0x80000000 --core msx
+hps_daemon=1
+hps_base=0x80000000
+config_section=msx
+nvram_dir=/media/fat/config/nvram/msx
+enabled=1

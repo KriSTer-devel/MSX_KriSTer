@@ -1,0 +1,23 @@
+{
+  "core_id": "msx",
+  "krister_repo": "https://github.com/KriSTer-devel/MSX_KriSTer",
+  "name": "MSX / MSX2 / MSX2+",
+  "category": "Computer",
+  "upstream_repo": "https://github.com/MiSTer-devel/MSX_MiSTer.git",
+  "upstream_commit": "0aac8a51d36db9fb8ea3cf8cafa68131946982bb",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_msx_kv260.tcl",
+  "rtl_file_count": 237,
+  "pll": {
+    "vco_mhz": 1181.25,
+    "err_pct": 0.0,
+    "mult_f": 23.625,
+    "divclk_divide": 1,
+    "clk0_divide_f": 13.75,
+    "clk1_divide": 55,
+    "clk2_divide": 14
+  },
+  "verification_status": "VERIFIED LIVE HDMI PASS",
+  "hdmi_status": "640x192 (MSX2+) @ 59.92 Hz, AXI_ERR=0"
+}
